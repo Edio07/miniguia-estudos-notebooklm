@@ -9,11 +9,20 @@ Objetivo: consolidar os principais tópicos cobrados na prova, praticar com o No
 ## 📚 Curadoria de Fontes
 As principais fontes utilizadas neste projeto foram:
 
+### Documentação Oficial
 1. [Microsoft Learn – Roteiro oficial PL-300](https://learn.microsoft.com/certifications/exams/pl-300)  
 2. [Documentação oficial do Power BI](https://learn.microsoft.com/power-bi/)  
 3. [Consultas DAX – Microsoft Learn](https://learn.microsoft.com/dax/dax-queries)  
 4. [Funções DAX no Power BI (Hashtag Treinamentos)](https://www.hashtagtreinamentos.com/funcoes-dax-power-bi)  
-5. [Guia de estudo oficial PL-300 – Microsoft (PDF)](https://learn.microsoft.com/certifications/resources/study-guides/pl-300)  
+5. [Guia de estudo oficial PL-300 – Microsoft (PDF)](https://query.prod.cms.rt.microsoft.com/cms/api/am/binary/RWREll)  
+
+### Simulados e Prática
+- [Simulado Microsoft – Assessments](https://learn.microsoft.com/en-us/certifications/practice-assessments-for-microsoft-certifications)  
+- [Simulado oficial PL-300 – Microsoft](https://learn.microsoft.com/en-us/certifications/exams/pl-300/practice/assessment?assessment-type=practice&assessmentId=48) 
+- [ExamTopics – PL-300](https://www.examtopics.com/exams/microsoft/pl-300/)  
+- [PassnExam – PL-300](https://www.passnexam.com/microsoft/pl-300/1)  
+- [ITExams – PL-300](https://www.itexams.com/info/PL-300)  
+- [Informações sobre o exame PL-300 – Microsoft Docs](https://docs.microsoft.com/pt-br/certifications/exams/pl-300)  
 
 ---
 
@@ -37,22 +46,4 @@ Exemplos de prompts usados no NotebookLM:
 - **Transformações com Power Query**: limpeza e preparação de dados.  
 - **Funções DAX**: cálculos, medidas e colunas calculadas.  
 - **Visualizações e relatórios**: boas práticas de design e storytelling.  
-- **Segurança e compartilhamento**: Row-Level Security e publicação no Power BI Service.  
-
-### 🔹 Glossário
-- **DAX**: Linguagem de expressões usada no Power BI.  
-- **Power Query**: Ferramenta de ETL para transformar dados.  
-- **Row-Level Security (RLS)**: Controle de acesso por nível de linha.  
-- **Workspace**: Ambiente colaborativo no Power BI Service.  
-
-### 🔹 Prompts Reutilizáveis
-- "Resuma os principais tópicos de DAX em até 5 bullets."  
-- "Explique Power Query para um iniciante."  
-- "Liste boas práticas de modelagem de dados no Power BI."  
-
----
-
-## 🚀 Como usar este repositório
-1. Leia os resumos e glossário para revisão rápida.  
-2. Use os prompts sugeridos no NotebookLM ou em outras IAs para reforçar os estudos.  
-3. Acompanhe a evolução até a certificação PL-300.  
+- **Segurança e compartilhamento**: Row-Level Security e publicação no
