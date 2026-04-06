@@ -1,1 +1,1 @@
-# miniguia-estudos-notebooklm
+# pl300-notebooklm
